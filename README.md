@@ -1,0 +1,2 @@
+# QuizSpiel
+QuizSpiel für SPL
