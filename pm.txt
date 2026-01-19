@@ -1,0 +1,15 @@
+Bereich|Level|Übung|Frage|A|B|C|D
+Methodik|1|Phasenmodelle|Welche Phase steht am Anfang eines Projekts?|Initiierung|Planung|Abschluss|Durchführung
+Methodik|1|Meilensteine|Was charakterisiert einen Meilenstein?|Ein Ereignis ohne Dauer|Ein Zeitraum|Ein Arbeitspaket|Ein Budgetposten
+Organisation|2|Rollen|Wer ist für das Budget und die Ressourcen verantwortlich?|Projekt-Sponsor|Projektleiter|Teammitglied|Kunde
+Planung|2|Netzplantechnik|Was berechnet der Vorwärts-Pass im Netzplan?|Früheste Termine|Späteste Termine|Pufferzeiten|Kritischer Pfad
+Risiko|3|Risikoanalyse|Wie berechnet man den Risikowert?|Eintrittswahrscheinlichkeit x Schadenshöhe|Budget / Zeit|Dauer + Puffer|Ressourcen * Kosten
+Methodik|3|Agile Werte|Was ist ein Kernwert des Agilen Manifests?|Individuen vor Prozessen|Prozesse vor Menschen|Dokumentation vor Software|Vertragsverhandlung vor Zusammenarbeit
+Abschluss|4|Lessons Learned|Was ist das Hauptziel von Lessons Learned?|Erfahrungen für Folgelandprojekte sichern|Schuldzuweisung|Budgeterhöhung|Projektdauer verkürzen
+Planung|4|Kritischer Pfad|Was ist die Besonderheit des kritischen Pfads?|Er hat keinen Puffer|Er hat die kürzeste Dauer|Er hat den größten Puffer|Er ist optional
+Methodik|2|Scrum|Was ist die Hauptaufgabe des Scrum Masters?|Beseitigung von Hindernissen für das Team|Zuweisung von Aufgaben an Entwickler|Festlegen der Produktvision|Verwaltung des Budgets
+Organisation|2|Stakeholder|Was ist ein primäres Ziel der Stakeholder-Analyse?|Einfluss und Interesse der Beteiligten bewerten|Den kritischen Pfad verkürzen|Die Serverkapazität planen|Die Urlaubsplanung des Teams
+Planung|3|Earned Value|Was misst der 'Schedule Performance Index' (SPI)?|Die zeitliche Effizienz des Projekts|Die Qualität der Arbeitsergebnisse|Die Mitarbeiterzufriedenheit|Den Stromverbrauch der IT
+Methodik|3|Agile Rollen|Wer priorisiert das Product Backlog in Scrum?|Product Owner|Scrum Master|Stakeholder|Entwicklungsteam
+Risiko|4|Strategien|Was bedeutet die Risikostrategie 'Mitigieren'?|Maßnahmen zur Reduzierung von Wahrscheinlichkeit oder Auswirkung|Das Risiko ignorieren|Das Risiko an eine Versicherung übertragen|Das gesamte Projekt abbrechen
+Methodik|4|Agile Meetings|Was ist das Ziel des 'Sprint Retrospective' Meetings?|Überprüfung und Verbesserung der Zusammenarbeit im Team|Vorstellung der fertigen Features beim Kunden|Tägliches kurzes Statusupdate|Planung der nächsten 12 Monate

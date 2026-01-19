@@ -1,0 +1,31 @@
+Diese Code-Zeilen nutzen eine effiziente Technik namens Bitmaske. 
+Dabei wird eine einzige Ganzzahl (int) als "Schalttafel" verwendet, um mehrere Funktionen gleichzeitig zu verwalten
+
+1.Funktionsweise der BitmaskeJedes Feature erhält eine Zahl, die einer Zweierpotenz entspricht ($2^0, 2^1, 2^2$ etc.). 
+Im Binärsystem hat jede dieser Zahlen genau eine 1 an einer eindeutigen Stelle:
+
+Feature				Dezimal		Binär (8-Bit Ausschnitt)	Stelle der "Eins"
+
+FEAT_UI				1			0000 0001				Ganz rechts
+FEAT_SOUND			2			0000 0010				2. von rechts
+FEAT_EXTRAS			4 			0000 0100				3. von rechts
+FEAT_EXAM			8			0000 1000				4. von rechts
+FEAT_FEEDBACK_PLUS	16			0001 0000				5. von rechts
+FEAT_PROGRESS_BAR	32			0010 0000				6. von rechts
+
+Vorteile dieser MethodeKompakte Speicherung: 
+nicht sechs verschiedene boolean-Variablen in der config.properties speichern
+
+2. Stattdessen nur eine einzige Zahl (den versionMode)
+
+3.Beispiel: Wenn UI (1) und Sound (2) dann Modus $1 + 2 = \mathbf{3}$.
+Beispiel: Der "Ultimate-Modus" (alle 6 Features) ergibt die Summe 63
+
+4.Einfache Abfrage: Mit dem bitweisen UND-Operator (&) kann das Programm blitzschnell prüfen, ob ein bestimmtes "Bit" gesetzt ist
+
+5:Java// Prüft, ob das 2. Bit (Wert 2) in der Zahl 63 enthalten ist
+if ((configMode & FEAT_SOUND) != 0) { ... }
+
+Flexibilität: das Programm in verschiedenen "Editionen" (z. B. Minimal-Version oder Prüfungs-Version) , indem einfach nur eine Zahl in der Konfiguration änderst
+
+.

@@ -1,0 +1,15 @@
+Bereich|Level|Übung|Frage|A|B|C|D
+Grundlagen|1|Normung|Welche internationale Normenreihe beschreibt Qualitätsmanagementsysteme?|ISO 9000 ff.|ISO 14001|ISO 27001|ISO 50001
+Methodik|1|PDCA-Zyklus|Wofür steht das 'A' im PDCA-Zyklus (Deming-Kreis)?|Action/Act|Analysis|Assessment|Audit
+Werkzeuge|2|7 QM-Werkzeuge|Welches Werkzeug wird zur Ursache-Wirkungs-Analyse verwendet?|Ishikawa-Diagramm (Fischgräte)|Pareto-Diagramm|Histogramm|Streudiagramm
+Methodik|2|Pareto-Prinzip|Was besagt die 80/20-Regel im Qualitätsmanagement?|80% Fehler durch 20% Ursachen|80% Kosten durch 20% Personal|80% Zeit für 20% Prüfung|80% Ertrag durch 20% Fehler
+Methodik|3|Six Sigma|Welches Ziel verfolgt die Six-Sigma-Methodik primär?|Null-Fehler-Toleranz (3,4 Fehler pro Mio.)|Kostensenkung|Schnellere Produktion|Mitarbeiterzufriedenheit
+Kultur|3|Kaizen|Was ist der Kern der japanischen Kaizen-Philosophie?|Kontinuierliche Verbesserung in kleinen Schritten|Radikale Innovation|Strenge Hierarchie|Abschaffung der Qualitätskontrolle
+Analyse|4|FMEA|Was bedeutet die Abkürzung FMEA?|Fehlermöglichkeits- und Einflussanalyse|Fast Management Evaluation Area|Final Model Entry Analysis|Functional Maintenance and Error Assessment
+Audit|4|Auditierung|Was ist das primäre Ziel eines System-Audits?|Die Wirksamkeit des QM-Systems prüfen|Mitarbeiter zu bestrafen|Neue Maschinen zu kaufen|Den Lagerbestand zählen
+Werkzeuge|2|Poka Yoke|Was beschreibt das Prinzip 'Poka Yoke'?|Technische Vorkehrungen zur Fehlervermeidung|Ein spezielles Reinigungsverfahren|Die japanische Lagerlogistik|Ein Entlohnungsmodell für Qualität
+Grundlagen|2|TQM|Wofür steht die Abkürzung TQM?|Total Quality Management|Technical Quality Model|Team Quota Method|Total Quantity Maintenance
+Methodik|3|DMAIC|In welcher Methode ist der DMAIC-Zyklus der Standardprozess?|Six Sigma|Wasserfall-Modell|Agile Softwareentwicklung|ISO 9001
+Werkzeuge|3|Pareto|Welches Ziel verfolgt ein Pareto-Diagramm?|Die wichtigsten Probleme von unwichtigen trennen|Den zeitlichen Ablauf planen|Zuständigkeiten klären|Die Mitarbeiteranzahl berechnen
+Analyse|4|Audit-Arten|Welches Audit wird von einer externen Zertifizierungsstelle durchgeführt?|Zertifizierungsaudit (Third Party Audit)|Internes Audit (First Party Audit)|Lieferantenaudit (Second Party Audit)|Selbstbewertung
+Werkzeuge|4|Kontrollkarten|Wofür wird die Statistische Prozesslenkung (SPC) genutzt?|Überwachung der Prozessstabilität mittels Regelkarten|Erstellung von Organigrammen|Planung der Marketing-Strategie|Berechnung der Gewinnmarge

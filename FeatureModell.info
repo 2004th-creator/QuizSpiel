@@ -1,0 +1,75 @@
+Domain-Model:
+
+Quiz
+	Core
+		Config-Manager: Verwaltung der CONFIG.PROPERTIES mit Boolean: Abfrage oder hidden
+		Dynamischer Content-Parser: Code erkennt automatisch das Trennzeichen (; oder |) in der Fragen-Datei und überspringt ungültige Zeilen
+		Spiel
+		Sound-Effekte: komplett immer jederzeit aktivierbar / deaktivierbar: Aktiviert die akustische Rückmeldung (\u0007) bei richtigen/falschen Antworten
+		Logging-Feature: Jedes Mal, wenn der Parser eine Zeile überspringt:  SYSTEM.LOG
+		
+	Game-Modus
+		Highscores / Multiplayer
+		StatistikManager-Analyse am Ende
+	
+
+	Lern-Modus
+		Runden-Modus
+		Lern-Module: variable Fragen-Dateien FRAGEN.TXT
+		Schwierigkeits-Level: 1-4, 0=alle
+		Bereich-Auswahl: bei den Fragen; 0-x, 0 = alle //eigentlich in Prüfungs-Modus, aber hier gebündelt
+		Lern-Management: Persistence; Das System trackt falsche Antworten in der ERRORS.LOG und erlaubt eine gezielte Wiederholung von Problem-Fragen.
+		Wochen-Tracking
+		
+		Progress Bar: Zeigt während der Fragenbeantwortung den visuellen Balken (█░) an.
+		Feedback Plus: Erlaubt das Einladen externer Sprüche aus der FEEDBACK.DAT für personalisierte Rückmeldungen.
+	
+
+	Prüfungs-Modus
+		Zeitlimit: Aktiviert das globale Zeitlimit (pruefungsZeitLimit) für die gesamte Runde
+		Zertifikat-Erstellung: mit Archiv-Funktion: Bei 100% Erfolg wird ein ASCII-Zertifikat  ZERTIFIAKT_NAME.TXT generiert und alte Zertifikate werden automatisch in einen Archiv-Ordner verschoben, wirklich robust und automatische Erkennung, ob der Ordner Archiv erst noch erstellt werden muss
+
+Feature-Modell
+		
+[+] Quiz-System (Root)
+    |
+    |--[M] Core (Infrastruktur)
+    |   |--[M] Config-Manager (Einstellungs-Persistenz)
+    |   |--[M] Dynamischer Content-Parser (Pipe/Semicolon Support)
+    |   |--[M] Spiel-Engine (Zustandssteuerung)
+    |   |--[O] Sound-Effekte (Beep-Support)
+    |   |--[O] Logging-Feature (SYSTEM.LOG)
+	|	|--[M] Shutdown Hook
+    |
+    |--[O] Game-Modus (Klassik)
+    |   |--[M] Highscores
+    |   |--[O] Multiplayer-Support
+    |   |--[O] Statistik-Analyse (Rundenende)
+    |
+    |--[O] Lern-Modus (Training)
+    |   |--[M] Lern-Management (ERRORS.LOG Tracking)
+    |   |--[M] Runden-Filter (Level- & Bereichs-Auswahl)
+    |   |--[O] Wochen-Tracking (Fortschritts-Historie)
+    |   |--[O] Progress-Bar (Visuelle Hilfe)
+    |   |--[O] Feedback-Plus (FEEDBACK.DAT Support)
+    |
+    |--[O] Prüfungs-Modus (Validierung)
+    |   |--[M] Zeitlimit (Globaler Timer)
+    |   |--[O] Zertifikat-Generator (ASCII & Archiv-Logik)
+
+	Legende: [M] = Mandatory (Erforderlich), [O] = Optional (Über Bitmaske schaltbar)
+
+Umsetzung einer Software-Produktlinie für Quiz-System in Java erfolgt in Laufzeit über eine Bitmaske in Kombination mit dem Config-Manager. 
+Preprocessor-Mechanismen wie Annotation Processing eignen sich weniger, da sie statisch sind und separate Builds erfordern, während eine Bitmaske dynamische Konfiguration ohne Neukompilierung ermöglicht.
+
+| Modul                | Bit | Maske (Hex) | Binär    |
+| -------------------- | --- | ----------- | -------- |
+| Sound-Effekte        | 0   | 0x1         | 00000001 |
+| Logging-Feature      | 1   | 0x2         | 00000010 |
+| Multiplayer-Support  | 2   | 0x4         | 00000100 |
+| Statistik-Analyse    | 3   | 0x8         | 00001000 |
+| Wochen-Tracking      | 4   | 0x10        | 00010000 |
+| Progress-Bar         | 5   | 0x20        | 00100000 |
+| Feedback-Plus        | 6   | 0x40        | 01000000 |
+| Zertifikat-Generator | 7   | 0x80        | 10000000 |
+

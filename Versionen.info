@@ -1,0 +1,113 @@
+Versionen [Stand Quiz-Spiel] [ppl-ai-file-upload.s3.amazonaws](https://ppl-ai-file-upload.s3.amazonaws.com/web/direct-files/attachments/103575874/ae3942c3-e76f-4b66-9327-b8604b249084/Versionen.txt)
+
+0.1  
+- fragen im code  
+
+0.2  
+- fragen in fragen.txt ausgelagert  
+- timer erste version funktioniert nicht  
+
+0.3  
+- weitere runden pro start  
+
+0.4  
+- frage-klasse mit feldern bereich level uebung  
+- konstruktor mit 9 parametern  
+- 3 zusätzliche getter  
+- laden über teile.length == 9 und new frage(teile … teile) [reddit](https://www.reddit.com/r/javahelp/comments/14qes0k/javaawt_not_importing/)
+- anzeige mit zusatzzeile für bereich level uebung  
+
+0.5  
+- fix der antwortauswertung  
+- auswahl der anzahl fragen  
+- fragentabelle für spl  
+
+0.7  
+- logik-fix nutzerbuchstabe a–d wird direkt mit buchstaben aus datei verglichen  
+- fehlerhafte methode bekommeAntwort entfernt  
+- timer-funktion mit System.in.available für nicht-blockierenden timeout  
+- struktur-anpassung alle klassen in einer datei kompilierbar  
+- scanner-sicherheit durch scHaupt.nextLine nach nextInt  
+
+0.8  
+- config-datei config.properties anlegen und auslesen  
+- highscore-datei einführen  
+- variable zeitparameter pro frage  
+
+0.10  
+- funktionen verfügbar  
+  - abruch jederzeit über ctrl+c mit shutdown-hook  
+  - abruch bei j n über taste q beendet schleife  
+  - timeout 10 sekunden pro frage mit auto-weiterlauf  
+  - sauberer scanner via try-with-resources automatisches close  
+
+0.11  
+- diverse bugs bereinigt  
+
+1.14  
+- antwortshuffling der optionen  
+- mehrspielermodus  
+
+1.15  
+- dateifilter in waehleQuizDatei ignoriert zertifikat_-dateien  
+- fortschrittsanzeige zeigeWochenFortschritt mit 7-tage-balkendiagramm aus highscores  
+- sound-system systemton über Toolkit.getDefaultToolkit().beep  
+
+1.3  
+- support für weitere eigene fragekataloge  
+
+1.49  
+- fehler-zähler im lernManager pro frage in falsche_fragen.txt  
+- schwierigkeits-analyse problemfragen mit meisten fehlversuchen beim start des wiederholungsmodus  
+- intelligentes löschen zähler wird nur bei richtiger antwort reduziert oder eintrag gelöscht  
+
+1.51  
+- ladeFehlerMap liefert leere map wenn datei fehlt  
+- hatFalscheFragen prüft existenz der datei robust  
+- frage-klasse fängt falsche split-längen ab  
+
+1.53  
+- abfrage am ende von starteSpiel zum bereinigen der fehlerliste  
+- lernManager erweitert um methode loescheAlleFehler  
+
+1.58  
+- anzeige aktiver optionen (sound highscores antwortkatalog statistikManager lernManager)  
+
+1.63  
+- neue dateistruktur  
+  - feedback.dat zitate und belohnungstexte  
+  - errors.log pädagogische liste der falschen fragen  
+  - highscores.log ergebnis-historie  
+  - config.properties konfiguration standard-user testerA  
+  - *.txt als quiz-kataloge im menü sichtbar  
+
+1.65  
+- fehlerbehebung bei core ui sound extras prüfung feedback progress bar in startmenü  
+- struktur-verbesserung durch klare dateiendungen .log .dat für usability  
+- modularität über bitmask-logik editionen von minimal bis ultimate  
+- setup-menü macht tool nutzbar ohne manuelles editieren der .properties  
+
+1.65.1 
+- Fix: Reihenfolge Logik-Ablauf korrigiert (Dateiwahl vor Filter-Abfrage zur Vermeidung von 0/0 Ergebnissen)  
+
+1.65.1 
+- Analyse: Gesamtcode auf 275 Zeilen optimiert und Klassenstruktur in QuizSpiel.java konsolidiert 
+
+1.66 	
+- Refactoring: Aufsplittung der Hauptmethode in Sub-Methoden zur Steigerung der Lesbarkeit 
+- Traceability: Einführung von @FEAT Tags und isFeat() Helper zur besseren Feature-Verfolgung im Code  
+- Usability: Optimierung der Dialog-Führung und Namensgebung der internen Variablen
+
+1.688
+- Berichtigung von Rundenabfrage und Moduleauswählen
+
+1.69
+- Nur ein Scanner, der durch alle Methoden gereicht wird
+- Ein Puffer-Flush eingebaut wurde, um hängende Zeilenumbrüche zu löschen
+- die Exception-Behandlung angepasst , dass sie nicht lautlos abstürzt
+
+
+
+
+todo  
+- weitere spl-features und varianten ergänzen 
